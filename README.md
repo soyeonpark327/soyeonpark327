@@ -44,4 +44,9 @@
   <img alt="팩맨이 먹어치우는 깃허브 잔디" src="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output/pacman-contribution-graph.svg">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output-snake/snake-dark.svg">
+  <img alt="잔디 먹는 뱀" src="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output-snake/snake.svg">
+</picture>
+
 </div>
