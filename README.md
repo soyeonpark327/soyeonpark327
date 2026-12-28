@@ -1,4 +1,7 @@
-# Hello World! 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=28&duration=2500&pause=2000&vCenter=true&width=420&height=50&lines=Hello+World!&color=F0F6FC">
+  <img alt="Hello World!" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=28&duration=2500&pause=2000&vCenter=true&width=420&height=50&lines=Hello+World!&color=1F2328">
+</picture>
 
 안 되면 될 때까지, 백엔드와 AI를 사랑하는 박소연입니다.
 
