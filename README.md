@@ -4,7 +4,7 @@
 
 ### Language
 
-<img src="https://skillicons.dev/icons?i=java,js,ts&theme=dark" alt="Java, JavaScript, TypeScript" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts&theme=dark" alt="Java, Python, JavaScript, TypeScript" />
 
 ### Frontend
 
