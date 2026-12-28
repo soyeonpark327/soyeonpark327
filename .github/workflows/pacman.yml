@@ -1,0 +1,39 @@
+name: pacman contribution graph
+
+on:
+  schedule:
+    - cron: "0 15 * * *" # 매일 한국시간 0시
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Block the action's analytics host
+        run: echo "127.0.0.1 elec.abozanona.me" | sudo tee -a /etc/hosts
+
+      - name: Generate SVG
+        # v5.3.2
+        uses: abozanona/pacman-contribution-graph@7332e1de7903ab780c3692a4127a59cc13872daa
+        with:
+          github_user_name: ${{ github.repository_owner }}
+
+      - name: Push SVG to output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+          cd dist
+          git init -q -b output
+          git add pacman-contribution-graph.svg pacman-contribution-graph-dark.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Update pacman graph"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
