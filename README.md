@@ -36,7 +36,7 @@
   height="300"
 />
 </a>
-
+</div>
 <br><br>
 ### 🟡 Pacman eats my daily GitHub contributions
 <picture>
@@ -45,6 +45,7 @@
 </picture>
 
 ### 🐍 Snake Contribution Animation
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output-snake/snake-dark.svg">
   <img alt="잔디 먹는 뱀" src="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output-snake/snake.svg">
