@@ -38,13 +38,16 @@
 </a>
 </div>
 <br><br>
+
 ### 🟡 Pacman eats my daily GitHub contributions
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output/pacman-contribution-graph-dark.svg">
   <img alt="팩맨이 먹어치우는 깃허브 잔디" src="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output/pacman-contribution-graph.svg">
 </picture>
 
 ### 🐍 Snake Contribution Animation
+
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/soyeonpark327/soyeonpark327/output-snake/snake-dark.svg">
