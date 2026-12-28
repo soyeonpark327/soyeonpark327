@@ -18,10 +18,6 @@
 
 <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql&theme=dark" alt="Supabase, PostgreSQL, MySQL" />
 
-### AI
-
-<img src="https://img.shields.io/badge/OpenAI%20API-412991?style=for-the-badge" alt="OpenAI API" /> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
-
 ### Tools
 
 <img src="https://skillicons.dev/icons?i=git,figma,notion&theme=dark" alt="Git, Figma, Notion" />
