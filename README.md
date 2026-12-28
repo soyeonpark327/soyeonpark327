@@ -1,9 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=28&duration=2500&pause=2000&vCenter=true&width=420&height=50&lines=Hello+World!&color=F0F6FC">
-  <img alt="Hello World!" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=28&duration=2500&pause=2000&vCenter=true&width=420&height=50&lines=Hello+World!&color=1F2328">
-</picture>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=C5E9E8&height=220&section=header&text=Hello%20World!%20%F0%9F%91%8B&fontSize=52&fontColor=1F4E56&fontAlign=68&fontAlignY=18&rotate=14&desc=soyeonpark327%27s%20GitHub&descSize=20&descAlign=67&descAlignY=40" width="100%" alt="Hello World! soyeonpark327's GitHub" />
+
+<div align="center">
+
+## Introduction 🙌
 
 안 되면 될 때까지, 백엔드와 AI를 사랑하는 박소연입니다.
+
+</div>
 
 ### Language
 
